@@ -91,7 +91,7 @@ The canvas generates a table like this:
 | **Notion AI**<br>*All-in-one AI workspace* | ● Direct Competitor | • Ecosystem lock-in<br>• Template distribution<br>• Low-price wedge | **Gap / Lagging** ⚠️<br>• Template ecosystem behind<br>• Enterprise brand favors them<br>• "Why not Notion?" top objection | • 100M+ MAU<br>• 30k+ templates drive 40% signups<br>• Sales cycle +40% on objection | **Defend** · **Close Gap** · **Monitor** |
 | **Gamma**<br>*AI decks & pages* | ● Emerging Challenger | • Instant generation<br>• No-design-skill wedge<br>• Viral sharing loops | **Potential Risk** ⚠️<br>• Faster time-to-first-output<br>• Presentation overlap growing | • ~$50M ARR<br>• 4x YoY growth<br>• Deck use case expanding into reports | **Validate** · **Experiment** |
 
-Each cell under **Core Play**, **Our Position**, and **Evidence** has 2–4 bullets with bold lead-ins. The live canvas uses **color-coded tags** (green = strength, amber = caution, gray = low priority) and **bilingual labels** (English + 中文).
+Each cell under **Core Play**, **Our Position**, and **Evidence** has 2–4 bullets with bold lead-ins. The live canvas uses **color-coded tags** (green = strength, amber = caution, gray = low priority) 
 
 ---
 
@@ -112,14 +112,14 @@ Full column specs, allowed values, color semantics, and decision guides: see [st
 
 ## Real Example
 
-A real competitor analysis for **Flowacts** (translated from the live Chinese canvas):
+A real competitor analysis for **Flowacts** :
 
 ### Notion AI — ● Direct Competitor
 - **Core Play**:
   - **Ecosystem lock-in** — AI embedded in existing doc workflow; no migration needed
   - **Template distribution** — 30k+ official + community templates; ~40% new users via organic search
   - **Low-price wedge** — $8/mo add-on bundled; near-zero decision friction
-- **Our Position**: **Gap / Lagging** (有差距)
+- **Our Position**: **Gap / Lagging** 
   - Template ecosystem behind; founder curation can't scale vs. 30k+ community
   - Enterprise brand perception: Fortune 500 associates "AI workspace" with Notion first (~85%+)
   - "Why not Notion?" is the #1 objection in Q3 2026 sales calls
@@ -134,7 +134,7 @@ A real competitor analysis for **Flowacts** (translated from the live Chinese ca
   - **Instant generation** — one-click deck from an outline; ChatGPT-level simplicity
   - **No design required** — system-authored layout removes the design-skill barrier
   - **Viral sharing** — real-time collab + instant publish drives PLG loops
-- **Our Position**: **Potential Risk** (有潜在风险)
+- **Our Position**: **Potential Risk** 
   - ARR ~$50M; 4x YoY growth
   - Deck/report overlap expanding; canvas use cases converging
 - **Evidence / Impact**:
