@@ -1,0 +1,5 @@
+Compare [Primary Brand] against competitors in the [Market/Category] space: [Competitor Names, comma-separated].
+
+For each competitor, classify their role (Direct Competitor, Emerging Challenger, Legacy Player, Indirect Alternative, or Future Threat), break down their core strategic play, assess our relative position, provide key evidence and market impact, and recommend an action (Defend, Close Gap, Monitor, Validate, Experiment, Maintain, Deprioritize, Differentiate, or Watchlist).
+
+Structure the output as a 6-column table: Competitor | Role | Core Play | Our Position | Evidence/Impact | Action.

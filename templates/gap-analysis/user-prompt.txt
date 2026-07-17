@@ -1,0 +1,1 @@
+Perform a gap analysis for a [Business Type/Industry] transitioning from [Current State/Model] to [Desired Future State/Model].
