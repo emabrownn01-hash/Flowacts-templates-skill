@@ -1,15 +1,17 @@
-# Flowacts Canvas Templates
+# product-roadmap-canvases
 
-> **Canvas templates by [Flowacts](https://flowacts.ai/)** — structured frameworks for competitive analysis, gap planning, and strategic thinking. Copy the prompts here to generate canvases in any AI tool, or [try them live on Flowacts](https://flowacts.ai/) for the full collaborative experience.
+> **Canvas templates by [Flowacts](https://flowacts.ai/)** — Copy the prompts here to generate canvases in any AI tool, or [try them live on Flowacts](https://flowacts.ai/) for the full collaborative experience.
 
 [![Built by Flowacts](https://img.shields.io/badge/Built_by-Flowacts-5B47FB?style=flat-square)](https://flowacts.ai/)
 [![Try it live](https://img.shields.io/badge/Try_it-Live_on_Flowacts-000000?style=flat-square)](https://flowacts.ai/)
 
 ---
 
-A collection of shareable canvas templates for Flowacts — structured frameworks that teams use to analyze strategy, plan projects, map journeys, and run structured thinking exercises.
+A curated collection of interactive visual frameworks—ranging from competitor analysis grids to gap analysis and product launch timelines.
 
-Each template is a **definition package** you can copy and paste into Flowacts to recreate the canvas structure. No backend integration required — these are the user-facing prompts and structural specifications that generate the collaborative workspace.
+We originally created and refined these canvas structures for our own day-to-day workflow and wanted to package them as open-source skills so anyone can generate, customize, and run them directly inside their favorite AI workspaces.
+
+Each template is a **definition package** you can copy and paste into your AI to recreate the canvas structure. No backend integration required — these are the user-facing prompts and structural specifications that generate the collaborative workspace.
 
 ---
 
@@ -93,16 +95,6 @@ The **structure spec** documents those details so:
 - Others can reproduce the same canvas
 
 Think of it as "the schema the prompt produces," written in human-readable form.
-
----
-
-## About Flowacts
-
-[Flowacts](https://flowacts.ai/) is an AI-powered collaborative workspace for structured thinking — strategy canvases, competitive analyses, project plans, and decision frameworks that teams build and iterate together.
-
-These templates work with any AI tool, but the full experience is in [Flowacts](https://flowacts.ai/), where canvases are **editable, collaborative, color-coded, and interactive**. The prompts here generate the structure; Flowacts brings it to life.
-
-**Want to see these templates in action?** [Try them on Flowacts →](https://flowacts.ai/)
 
 ---
 
