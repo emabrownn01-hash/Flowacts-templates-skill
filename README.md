@@ -30,7 +30,7 @@ More templates coming: SWOT Analysis, User Journey Map, Gantt Chart, Meeting Age
 
 Each template folder contains:
 
-1. **README.md** — what the template does, when to use it, what structure it generates
+1. **SKILL.md** — what the template does, when to use it, what structure it generates
 2. **user-prompt.txt** — the one-liner prompt with `[fill-in variables]` you customize
 3. **structure-vN.md** — the canvas structure spec (columns, roles, tags, allowed values)
 
@@ -50,7 +50,7 @@ Every template follows this structure:
 ```
 templates/
   {template-name}/
-    README.md                 # Overview, use cases, structure summary
+    SKILL.md                  # Overview, use cases, structure summary
     user-prompt.txt           # The one-liner with [variables]
     structure-v1.md           # Canvas structure spec
 ```
